@@ -1,0 +1,15 @@
+# data, weights and secrets are never committed
+*.pt
+*.pth
+*.ckpt
+*.npy
+*.npz
+*.mp4
+*.tar
+*.zip
+data/
+weights/
+kaggle.json
+.env
+__pycache__/
+.ipynb_checkpoints/
